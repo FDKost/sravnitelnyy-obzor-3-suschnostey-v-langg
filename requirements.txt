@@ -1,0 +1,6 @@
+langgraph
+langchain-openai
+langchain-tavily
+tavily-python
+python-dotenv
+openai
